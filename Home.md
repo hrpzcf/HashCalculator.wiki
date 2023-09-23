@@ -26,4 +26,4 @@
 
 ## 使用帮助
 
-- [HashCalculator-5.1.0](HashCalculator-5.1.0.md)
+- [HashCalculator-5.1.0](https://github.com/hrpzcf/HashCalculator/wiki/HashCalculator-5.1.0)
