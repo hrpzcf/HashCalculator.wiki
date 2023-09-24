@@ -27,3 +27,4 @@
 ## 使用帮助
 
 - [HashCalculator-5.1.0](https://github.com/hrpzcf/HashCalculator/wiki/HashCalculator-5.1.0)
+- [HashCalculator-5.1.0 (Gitee)](https://gitee.com/hrpzcf/HashCalculator/wikis/HashCalculator-5.1.0)
