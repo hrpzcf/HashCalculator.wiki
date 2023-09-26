@@ -141,7 +141,7 @@
 # 可能出现的异常的含义
 
 + 复制哈希结果时弹出窗口显示"复制哈希结果失败"：点击复制按钮过快或者偶发复制失败。
-+ 弹窗显示"意外的异常，可打开帮助页面末尾链接向开发者反馈"：程序意料之外的异常，可以到 [Gitee Issues](https://gitee.com/hrpzcf/HashCalculator/issues) 或 [GitHub Issues](https://github.com/hrpzcf/HashCalculator/issues) 或 [吾爱破解论坛](https://www.52pojie.cn/thread-1671702-1-1.html) 向开发者反馈问题（需要登录）。
++ 弹窗显示"意外的异常，可打开帮助页面末尾链接向开发者反馈"：程序意料之外的异常，可以到 [Gitee Issues](https://gitee.com/hrpzcf/HashCalculator/issues) 或 [GitHub Issues](https://github.com/hrpzcf/HashCalculator/issues) 或 [吾爱破解论坛](https://www.52pojie.cn/thread-1838629-1-1.html) 向开发者反馈问题（需要登录）。
 + 在依据所在文件夹中找不到依据中列出的文件：请确认依据文件 hashsums 是否与要被计算哈希值的文件在同一个文件夹。如果要被计算哈希值的文件在比 hashsums 更深层的文件夹中，则请打开"设置"，检查"直接使用校验依据进行校验时"设置项是否选择了"搜索依据所在目录的所有子文件"选项。
 + 要计算哈希值的文件不存在或无法访问：可能因为用户权限原因无法访问该要被计算哈希值的文件。
 + 读取要被计算哈希值的文件失败或计算出错：打开要被计算哈希值的文件失败，或者计算该文件哈希值的过程中出现不可预料的错误。
