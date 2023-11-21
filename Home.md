@@ -1,16 +1,31 @@
-## 软件简介
+# 软件简介
 
-- 本软件主要是为了批量计算、批量校验文件的哈希值而设计，减少批量计算、校验、统计的麻烦。
-- 用来计算单个文件的哈希值也很方便。
-- 本软件是开源软件，源代码在 [GitHub](https://github.com/hrpzcf/HashCalculator) 和 [Gitee](https://gitee.com/hrpzcf/HashCalculator) 上。 
+- HashCalculator 是一个文件哈希值计算工具，为批量计算、批量校验文件的哈希值而优化设计，旨在减少批量计算、校验、统计、查找、筛选方面的麻烦。
+- HashCalculator 是开源软件，源代码在 [GitHub](https://github.com/hrpzcf/HashCalculator) 和 [Gitee](https://gitee.com/hrpzcf/HashCalculator) 上。 
 
-<br/>
+# 功能特点
 
-## 功能特点
-
-- 支持的哈希算法有：SHA1、SHA224、SHA256、SHA384、SHA512、SHA3、MD5、Crc32、XxHash、Blake2b、Blake2s、Blake3、Whirlpool。
-- 计算所得哈希值的输出方式可选择 Base64 或十六进制大/小写。
-- 支持导出计算结果到文件。
+- 支持多种哈希算法：
+    - XXH32
+    - XXH64
+    - XXH3 (XXH3-64)
+    - XXH128 (XXH3-128)
+    - MD5
+    - Crc32/Crc64
+    - QuickXor
+    - Whirlpool
+    - SHA1
+    - SHA2: 224/256/384/512
+    - SHA3: 224/256/384/512
+    - Blake2b: 224/256/384/512
+    - Blake2bp: 224/256/384/512
+    - Blake2s: 224/256
+    - Blake2sp: 224/256
+    - Blake3: 224/256/384/512
+    - Streebog: 256/512
+- 单文件运行，无需安装。
+- 内建多种筛选器，支持对大批量的哈希结果进行筛选、查找。
+- 计算所得哈希值的输出方式可选择 Base64 或十六进制大/小写字母。
 - 支持同时运行多个计算文件哈希值的任务 (1 ~ 8 个)。
 - 每个计算任务可以同时计算一个文件的多个算法的哈希值。
 - 支持直接拖拽文件/文件夹到主界面表格中计算文件哈希值。
@@ -19,13 +34,6 @@
 - 支持把计算所得的结果导出为文本文件，可选 .txt 扩展名或 .hcb 扩展名，其中 .hcb 扩展名的文件支持直接双击自动打开 HashCalculator 进行校验(在设置中打开了文件关联后)。
 - 其他未列出的功能...
 
-## 适用用户
-
-+ 需要对文件夹下大量文件名混乱的文件计算哈希值以找出相同文件的用户
-+ 需要快速对一批文件生成哈希值并发布的用户
-+ 需要快速校验一批文件的哈希值是否与文件发布者公布的哈希值一致的用户
-+ 等等...
-
 ## 使用帮助
 
 - [HashCalculator-5.1.0](https://github.com/hrpzcf/HashCalculator/wiki/HashCalculator-5.1.0)
@@ -33,3 +41,6 @@
 
 - [HashCalculator-5.4.0](https://github.com/hrpzcf/HashCalculator/wiki/HashCalculator-5.4.0)
 - [HashCalculator-5.4.0 (Gitee)](https://gitee.com/hrpzcf/HashCalculator/wikis/HashCalculator-5.4.0)
+
+- [HashCalculator-5.7.0](https://github.com/hrpzcf/HashCalculator/wiki/HashCalculator-5.7.0)
+- [HashCalculator-5.7.0 (Gitee)](https://gitee.com/hrpzcf/HashCalculator/wikis/HashCalculator-5.7.0)
